@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rishabh Chaudhary
 
-<!--
-**carishabhchaudhary/carishabhchaudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CA Finalist & Financial Analyst** based in Mumbai, India.
 
-Here are some ideas to get you started:
+CA Intermediate (both groups) cleared, appeared for CA Final in November 2026. B.Com from the University of Mumbai with a 9.55 CGPA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+- **A.T. Jain & Co** - Industrial Trainee (Jan 2024 - Jan 2026): statutory audits, limited reviews, tax audits, LFAR drafting, TDS compliance, Form 15CB
+- **BDO India LLP** - Audit & Assurance (Feb 2023 - Jan 2024): statutory audits, limited reviews, risk control matrices, journal entry testing
+
+## What I work with
+
+- Audit & assurance, taxation and compliance
+- Financial planning & analysis (FP&A)
+- MS Excel, Power Query, IDEA CaseWare, Tally ERP 9 / Prime, ClearTDS & E-TDS, SQL
+
+## Currently
+
+- Looking for finance / audit roles in Mumbai (Virar-Andheri corridor)
+- Pursuing the ThinkingBridge FP&A MasterClass
+
+## Connect
+
+- Portfolio: https://carishabhchaudhary.github.io
+- LinkedIn: https://www.linkedin.com/in/23rishabhchaudhary
+- Email: 05rishabhchaudhary@gmail.com
