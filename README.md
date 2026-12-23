@@ -28,6 +28,7 @@ I work across statutory audit, taxation and financial planning & analysis - and 
 | Audit & Assurance | BDO India LLP | Feb 2023 - Jan 2024 |
 
 **A.T. Jain & Co** - statutory audits, limited reviews, tax audits, LFAR drafting, TDS compliance, Form 15CB
+
 **BDO India LLP** - statutory audits, limited reviews, risk control matrices, journal entry testing
 
 ## Skills & Tools
